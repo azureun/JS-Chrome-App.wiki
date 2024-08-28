@@ -13,8 +13,9 @@ function onLoginSubmit(event) {
     //console.log(loginInput.value);  //Log In 버튼 여러번 눌러도 저장된 값 유지함을 알 수 있음.
     
     const username = loginInput.value;
-    loginForm.classList.add("hidden");      //로그인 입력란 사라지게 함.
-    console.log(username);                  //로그인 값 출력
+    //greeting.innerText = "Hello " + username;
+    greeting.innerText = `Hello ${username}!`;      //같은 표현
+    greeting.classList.remove(HIDDEN_CLASSNAME);    
 }
 
 function handleLinkClick(event){
