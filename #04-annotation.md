@@ -1,3 +1,4 @@
+```javascript echo
 // # 04 Login
 const loginForm = document.querySelector("#login-form");
 const loginInput = document.querySelector("#login-form input");
@@ -30,4 +31,4 @@ loginForm.addEventListener("submit", onLoginSubmit);    //JS가 event object를 
 // onLoginSubmit() 안에 event object 정보를 가지고 있는 상태에서 실행.
 
 link.addEventListener("click", handleLinkClick);    //google링크 누르면 팝업창 뜸.
-
+```
